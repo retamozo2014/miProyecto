@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    color: black;
+    background-color: aqua;
+}
+
+header{
+    width: 100%;
+    height: 50%;
+    color: black;
+    background-color: rgb(10, 102, 110);
+    padding: 2%;
+}
+
+h1{
+    font-size: 3em;
+    color: red;
+    text-align: center;
+    width: 50%;
+}
+
+p{
+    text-transform: uppercase;
+    background-color: rgb(195, 195, 146);
+    color: blue;
+    text-align: justify;
+    margin: 2%;
+    padding: 2%;
+    font-weight: bold;
+    font-style: italic;
+}
+/*
+a{
+    text-decoration: none;
+    color: black;
+}*/
+
+a:link{
+    text-decoration: none;
+    color: black;
+}
+
+:hover{
+    color: green;
+    text-decoration: underline;
+}
+
+:visited{
+    color: black;
+}
+
+:active{
+    color: orange;
+}
+
+img{
+    width: 50%;
+    height: auto;
+    background-image: none;
+    background-repeat: repeat-y;
+}
+
+ul{
+    list-style-type: square;
+}
+
+
+form{
+    width: 100%;
+    height: 150px;
+    border: 1px solid black;
+    margin: auto;
+}
+
+#mail{
+    color: rgb(183, 255, 0);
+    background-color: rgb(169, 169, 176);
+}
+
+.decoracion{
+    background-color: blueviolet;
+    color: bisque;
+    text-transform: uppercase;
+}
